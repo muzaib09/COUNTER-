@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #24243e, #141e30, #0f0f14);
+  overflow: hidden;
+}
+
+.counter {
+  width: 420px;
+  padding: 50px 40px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.5),
+    inset 0 1px 1px rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+#count {
+  font-size: 8rem;
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 40px;
+  /* text-shadow:0 0 25px #4f8cff; */
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  border-radius: 16px;
+  transition: 0.3s;
+  color: white;
+  font-weight: 700;
+}
+
+#decrease,
+#increase {
+  width: 70px;
+  height: 70px;
+  font-size: 2rem;
+}
+
+#reset {
+  width: 130px;
+  height: 70px;
+  font-size: 1rem;
+}
+
+#increase {
+  background: linear-gradient(135deg, #00ff87, #00b894);
+  box-shadow: 0 0 25px rgba(0, 255, 135, 0.4);
+}
+
+#decrease {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  box-shadow: 0 0 25px rgba(255, 65, 108, 0.4);
+}
+
+#reset {
+  background: linear-gradient(135deg, #4f8cff, #7c4dff);
+  box-shadow: 0 0 25px rgba(79, 140, 255, 0.4);
+}
+
+button:hover {
+  transform: translateY(-5px) scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
